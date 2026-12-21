@@ -28,7 +28,25 @@ export function Hero() {
   );
   return (
     <section className="hero" ref={ref}>
-      <div className="hero-noise" />
+      {/* BACKGROUND VIDEO */}
+<div className="hero-video">
+  <video
+    autoPlay
+    muted
+    loop
+    playsInline
+    preload="auto"
+  >
+    <source
+      src="/videos/hero.mp4"
+      type="video/mp4"
+    />
+  </video>
+
+  <div className="hero-video-overlay" />
+</div>
+
+<div className="hero-noise" />
       <div className="hero-content">
         <div className="hero-overline">
           LAGOS, NIGERIA THE DECEMBER EDITION 2026
@@ -55,7 +73,7 @@ export function Hero() {
           </Link>
         </div>
       </div>
-      <div className="hero-art" aria-hidden="true">
+      {/* <div className="hero-art" aria-hidden="true">
         <svg viewBox="0 0 500 500" role="presentation">
           <path
             d="M70 15 C 490 15 90 170 420 195 S 105 360 415 475"
@@ -124,7 +142,7 @@ export function Hero() {
           <br />
           OF POSSIBILITY 
         </div>
-      </div>
+      </div> */}
       <div className="hero-bottom">
         <span>AN INTERACTIVE GUIDE TO DECEMBER</span>
         <span>SCROLL TO DISCOVER </span>

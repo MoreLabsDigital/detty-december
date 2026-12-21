@@ -18,6 +18,7 @@ import {
 const LINKS = [
   { href: "/#board", label: "THE BOARD" },
   { href: "/play", label: "PLAY" },
+  { href: "/wrapped", label: "WRAPPED" },
   { href: "/explore", label: "EXPLORE" },
   { href: "/plans", label: "MY PLANS" },
 ] as const;
